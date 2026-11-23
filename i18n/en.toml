@@ -39,6 +39,8 @@ theme_imagery = "Imagery & maps"
 theme_terrain = "Terrain"
 theme_outdoors = "Outdoors"
 theme_risks = "Natural risks"
+theme_urban = "Cities"
+theme_simulation = "Simulation"
 
 # Plural forms: the gallery script reads them from data attributes.
 [demos_count]

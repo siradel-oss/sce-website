@@ -39,6 +39,8 @@ theme_imagery = "Imagerie et cartes"
 theme_terrain = "Relief"
 theme_outdoors = "Plein air"
 theme_risks = "Risques naturels"
+theme_urban = "Ville"
+theme_simulation = "Simulation"
 
 [demos_count]
 one = "{{ .Count }} démo"
